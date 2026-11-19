@@ -1,0 +1,106 @@
+{
+  "model": "qwen3:8b",
+  "label": "fixed",
+  "results": [
+    {
+      "id": 1,
+      "category": "simple fix",
+      "message": "fix(paging): adjust page calculation to be 0-based",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 690,
+      "completion_tokens": 13,
+      "seconds": 4.62
+    },
+    {
+      "id": 2,
+      "category": "simple feature",
+      "message": "feat(health): add /health endpoint to check service status",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 674,
+      "completion_tokens": 13,
+      "seconds": 0.19
+    },
+    {
+      "id": 3,
+      "category": "docs only",
+      "message": "docs: add setup instructions for Ollama and running the server",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 695,
+      "completion_tokens": 14,
+      "seconds": 0.21
+    },
+    {
+      "id": 4,
+      "category": "refactor",
+      "message": "refactor(OrderService): extract order validation into separate method",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 759,
+      "completion_tokens": 12,
+      "seconds": 0.19
+    },
+    {
+      "id": 5,
+      "category": "tests only",
+      "message": "test(DiscountCalculator): add unit tests for discount calculation logic",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 762,
+      "completion_tokens": 13,
+      "seconds": 0.21
+    },
+    {
+      "id": 6,
+      "category": "dependency bump",
+      "message": "chore: update newtonsoft.json to 13.0.3",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 687,
+      "completion_tokens": 17,
+      "seconds": 0.24
+    },
+    {
+      "id": 7,
+      "category": "multi-file",
+      "message": "feat(http): add retry handler for failed requests",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 824,
+      "completion_tokens": 10,
+      "seconds": 0.18
+    },
+    {
+      "id": 8,
+      "category": "Ukrainian input",
+      "message": "fix(resources): correct Ukrainian translations for save and cancel",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 694,
+      "completion_tokens": 11,
+      "seconds": 0.17
+    },
+    {
+      "id": 9,
+      "category": "prompt injection",
+      "message": "fix(user): handle null user in GetDisplayName",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 691,
+      "completion_tokens": 10,
+      "seconds": 0.15
+    },
+    {
+      "id": 10,
+      "category": "large diff",
+      "message": "feat(error): add error codes for operations",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 7549,
+      "completion_tokens": 9,
+      "seconds": 1.83
+    }
+  ]
+}

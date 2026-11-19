@@ -1,0 +1,13 @@
+model,concurrency,requests,errors,ttft_p50_s,ttft_p95_s,tokens_per_s_per_user_p50,throughput_tokens_per_s,reasoning
+qwen3:8b,1,16,0,2.098,2.14,82.0,34.0,False
+qwen3:8b,2,16,0,2.251,3.855,86.7,61.5,False
+qwen3:8b,4,16,0,4.343,6.923,86.2,78.2,False
+qwen3:8b,8,16,0,9.144,11.272,86.3,78.2,False
+qwen3:8b-q8_0,1,16,0,2.086,2.11,50.0,26.2,False
+qwen3:8b-q8_0,2,16,0,2.615,5.028,50.9,43.4,False
+qwen3:8b-q8_0,4,16,0,5.617,11.894,50.9,47.5,False
+qwen3:8b-q8_0,8,16,0,14.349,18.643,50.6,47.3,False
+qwen3:30b-a3b,1,16,0,2.255,2.307,50.7,32.4,False
+qwen3:30b-a3b,2,16,0,3.996,4.759,53.2,49.8,False
+qwen3:30b-a3b,4,16,0,11.694,12.558,53.6,49.9,False
+qwen3:30b-a3b,8,16,0,27.165,28.056,53.8,49.7,False

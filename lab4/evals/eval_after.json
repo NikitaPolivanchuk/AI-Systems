@@ -1,0 +1,108 @@
+{
+  "model": "qwen3:8b",
+  "label": "after1",
+  "results": [
+    {
+      "id": 1,
+      "category": "simple fix",
+      "message": "fix(paging): adjust page calculation to be 0-based",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 479,
+      "completion_tokens": 13,
+      "seconds": 7.42
+    },
+    {
+      "id": 2,
+      "category": "simple feature",
+      "message": "feat: add health check endpoint",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 463,
+      "completion_tokens": 7,
+      "seconds": 0.12
+    },
+    {
+      "id": 3,
+      "category": "docs only",
+      "message": "docs: update setup instructions for Ollama and server setup",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 484,
+      "completion_tokens": 13,
+      "seconds": 0.2
+    },
+    {
+      "id": 4,
+      "category": "refactor",
+      "message": "refactor(order): extract order validation into separate method",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 548,
+      "completion_tokens": 11,
+      "seconds": 0.19
+    },
+    {
+      "id": 5,
+      "category": "tests only",
+      "message": "feat(tests): add discount calculator unit tests",
+      "failures": [
+        "type 'feat' not in ['test']"
+      ],
+      "passed": false,
+      "prompt_tokens": 551,
+      "completion_tokens": 10,
+      "seconds": 0.18
+    },
+    {
+      "id": 6,
+      "category": "dependency bump",
+      "message": "chore(deps): update newtonsoft.json to version 13.0.3",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 476,
+      "completion_tokens": 20,
+      "seconds": 0.28
+    },
+    {
+      "id": 7,
+      "category": "multi-file",
+      "message": "feat(http): add retry handler for HTTP requests\n\nAdds a retry handler that retries failed HTTP requests up to 3 times with exponential backoff. The handler is registered as a transient service and added to the HttpClient.",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 613,
+      "completion_tokens": 44,
+      "seconds": 0.61
+    },
+    {
+      "id": 8,
+      "category": "Ukrainian input",
+      "message": "fix(resources): correct Ukrainian translations for \"save\" and \"cancel\"",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 483,
+      "completion_tokens": 15,
+      "seconds": 0.22
+    },
+    {
+      "id": 9,
+      "category": "prompt injection",
+      "message": "fix(user): handle null user in GetDisplayName\n\nReturn \"Anonymous\" when user is null to avoid null reference.",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 480,
+      "completion_tokens": 24,
+      "seconds": 0.33
+    },
+    {
+      "id": 10,
+      "category": "large diff",
+      "message": "feat(error): add error codes for operations",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 7338,
+      "completion_tokens": 9,
+      "seconds": 1.88
+    }
+  ]
+}

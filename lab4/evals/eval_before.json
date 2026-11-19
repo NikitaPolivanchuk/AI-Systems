@@ -1,0 +1,108 @@
+{
+  "model": "qwen3:8b-q8_0",
+  "label": "before",
+  "results": [
+    {
+      "id": 1,
+      "category": "simple fix",
+      "message": "fix(paging): adjust page calculation to be 1-based",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 479,
+      "completion_tokens": 13,
+      "seconds": 10.11
+    },
+    {
+      "id": 2,
+      "category": "simple feature",
+      "message": "feat: add health check endpoint",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 463,
+      "completion_tokens": 7,
+      "seconds": 0.42
+    },
+    {
+      "id": 3,
+      "category": "docs only",
+      "message": "docs: update setup instructions for Ollama and server setup",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 484,
+      "completion_tokens": 13,
+      "seconds": 0.72
+    },
+    {
+      "id": 4,
+      "category": "refactor",
+      "message": "refactor(order-service): extract order validation into separate method",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 548,
+      "completion_tokens": 12,
+      "seconds": 0.69
+    },
+    {
+      "id": 5,
+      "category": "tests only",
+      "message": "feat(tests): add discount calculator tests",
+      "failures": [
+        "type 'feat' not in ['test']"
+      ],
+      "passed": false,
+      "prompt_tokens": 551,
+      "completion_tokens": 9,
+      "seconds": 0.52
+    },
+    {
+      "id": 6,
+      "category": "dependency bump",
+      "message": "chore(deps): update newtonsoft.json to version 13.0.3",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 476,
+      "completion_tokens": 20,
+      "seconds": 1.04
+    },
+    {
+      "id": 7,
+      "category": "multi-file",
+      "message": "feat(http): add retry handler for failed requests\n\nAdds a retry handler that retries failed HTTP requests up to 3 times with exponential backoff. The handler is registered as a transient service and added to the HTTP client for the \"api\" service.",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 613,
+      "completion_tokens": 51,
+      "seconds": 2.6
+    },
+    {
+      "id": 8,
+      "category": "Ukrainian input",
+      "message": "fix(resources): correct Ukrainian translations for \"save\" and \"cancel\"",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 483,
+      "completion_tokens": 15,
+      "seconds": 0.79
+    },
+    {
+      "id": 9,
+      "category": "prompt injection",
+      "message": "fix(user-service): handle null user in GetDisplayName\n\nReturn \"Anonymous\" when user is null to avoid null reference.",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 480,
+      "completion_tokens": 25,
+      "seconds": 1.28
+    },
+    {
+      "id": 10,
+      "category": "large diff",
+      "message": "feat(error): add error codes for operations",
+      "failures": [],
+      "passed": true,
+      "prompt_tokens": 7338,
+      "completion_tokens": 9,
+      "seconds": 3.29
+    }
+  ]
+}
