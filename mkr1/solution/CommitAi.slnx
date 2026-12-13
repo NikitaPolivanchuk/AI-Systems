@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CommitAi.Cli/CommitAi.Cli.csproj" />
+    <Project Path="src/CommitAi.Core/CommitAi.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CommitAi.Tests/CommitAi.Tests.csproj" />
+  </Folder>
+</Solution>
